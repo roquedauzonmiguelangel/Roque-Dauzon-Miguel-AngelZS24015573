@@ -1,0 +1,447 @@
+public class ejer1{
+	public static void main (String args[]){
+	String gg[]={"Miguel","Angel","Elisa","Kelly","Victor","Paul","Melina","Alfredo","Malena","Axel",};
+	int j=0;
+	while(j<10){
+	System.out.println("NOMBRES:  "+ gg[j]);
+	j++;
+}
+}
+}
+
+public class ejer2{
+    public static void main(String [] args){
+        System.out.println("Los numeros pares del 1 al 20 son : " );
+    int j=0;
+    while (j<=20){
+        if (j % 2 == 0){
+        System.out.println(j);
+        
+    }
+    j++;
+    }
+    }
+}
+
+import java.util.Scanner;
+
+public class ejer3 {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+
+        int adeudo = -1000;
+        int adeudoo = 1000;
+        char c = 's';
+
+        do {
+            System.out.print("ELIGE LA OPERACION QUE DESEAS REALIZAR \n1: CONSULTA \n2: PAGO DEL MES \n3: PAGO DEL ADEUDO \n4: SALIR\n");
+            int j = sc.nextInt();  // <-- AQUÍ SE VUELVE A PEDIR LA OPCIÓN
+
+            if(j == 1){
+                System.out.print("La consulta de tu estado de cuenta es\n" + adeudo);
+            } else if(j == 2){
+                System.out.print("Este es su pago de mes\n" + adeudo);
+            } else if(j == 3){
+                System.out.print("Este es tu pago de adeudo \n" + adeudo);
+            } else if(j == 4){
+                System.out.print("HA SALIDO DEL PROGRAMA DE BANCO\n");
+            } else {
+                System.out.print("Opción inválida.\n");
+            }
+
+            System.out.println("\n¿Desea volver a ejecutar alguna acción? (s/n): ");
+            c = sc.next().charAt(0);
+
+        } while(c == 's' || c == 'S');
+
+        System.out.print("PROGRAMA TERMINADO");
+    }
+}
+
+import java.util.Scanner;
+
+public class ejer4 {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+
+        double saldobase=5000;
+        char c = 's';
+        double st=0;
+
+        do {
+            System.out.print("\tBIENVENIDO A EL CAJERO AUTOMATICO\nSU SALDO ES DE:" + saldobase + "\n\n\tQUE CANTIDAD DESEA RETIRAR EL DIA DE HOY\n");
+            int retiro = sc.nextInt();  
+
+            if(saldobase < retiro){
+                System.out.print("SALDO INSUFICIENTE");
+            } else if(retiro < saldobase){
+                st= saldobase-retiro;
+                System.out.print("ESTE ES TU SALDO ACTUAL" + st);
+            } else {
+                System.out.print("Opcion invalida.\n");
+            }
+
+            System.out.println("\nDesea volver a ejecutar alguna accion? (s/n): ");
+            c = sc.next().charAt(0);
+
+        } while(c == 's' || c == 'S');
+
+        System.out.print("PROGRAMA TERMINADO");
+    }
+}
+
+import java.util.Scanner;
+
+public class ejer5 {
+    public static void main(String[] args){
+        for (int j=0;j<6;j++){
+                for(int l = 0;l<=j;l++){
+            
+            System.out.print("*");
+                }
+        System.out.println("");
+        }
+    }
+}
+
+import java.util.Scanner;
+public class ejer6{
+    public static void main(String[] args){
+            Scanner sc = new Scanner(System.in);
+            int l=0,reprovados=0,aprovados=0;
+            int j=0;
+            int multiplicacion=0;
+            
+        for (l=0;l<5;l++){
+             System.out.println("inserta tu calificacion ");
+            j=sc.nextInt();
+            multiplicacion = multiplicacion + j;
+            
+            if (j>6)
+            {aprovados++;
+            }else{reprovados++;
+            }       
+        }
+       double promedio = multiplicacion/5;
+       System.out.print("Esta es el total de aprovados: " + aprovados + "\nEsta es el total de reprovados: " + reprovados + "\nEste es el promedio del grupo" + promedio);
+    }
+}
+
+import java.util.Scanner;
+public class ejer7{
+    public static void main(String[] args){
+            Scanner sc = new Scanner(System.in);
+            int k=0;
+            int j=0;
+            int multiplicacion=0;
+        System.out.println("COLOCA EL NUMERO ENTERO QUE DESEAS REALIZARLE SU TABLA DE MULTIPLICACION");
+        j=sc.nextInt();
+        
+        for (k=1;k<11;k++){
+                    multiplicacion = j*k;
+            
+            System.out.println(j + "x" + k + "=" + multiplicacion);
+                }
+       
+    }
+}
+
+public class ejer8{
+    public static void main(String args[]){
+        double ahorro = 500, ahorrot=0,aahorro=0;
+        for(int j =0;j<13;j++){
+        aahorro=aahorro+ahorro;
+       aahorro=aahorro+500*9.0/100;
+       ahorrot=ahorrot+aahorro;
+       
+        System.out.println("EL MES" + j + "se lleva ahorrado "
++ ahorrot);
+}
+          System.out.print("esto ahorraste en los meses " + ahorrot);
+    }
+  
+}
+
+import java.util.Scanner;
+
+public class ejer9 {
+    public static void main(String args[]) {
+
+        Scanner sc = new Scanner(System.in);
+
+        double total = 0, promedio = 0;
+        double calificacion[] = new double[6];
+
+        for (int i = 0; i < 6; i++) {
+            System.out.print("Ingresa la calificación del alumno " + (i + 1) + ": ");
+            calificacion[i] = sc.nextDouble(); 
+
+            total = total + calificacion[i];  
+        }
+
+        promedio = total / 6;
+
+        System.out.println("\nCALIFICACIONES CAPTURADAS:");
+        for (int i = 0; i < 6; i++) {
+            System.out.println("Alumno " + (i + 1) + ": " + calificacion[i]);
+        }
+
+     
+        System.out.println("\nPROMEDIO FINAL DEL GRUPO: " + promedio);
+    }
+}
+
+
+import java.util.Scanner;
+	public class ejer10{
+    	public static void main(String agrs[]){
+    	Scanner sc = new Scanner (System.in);
+	int j = 0;
+    	int numero[]= new int [10];
+    	System.out.println("escribe un numero entero");
+    		for 
+    		(j=0;j<10;j++){
+
+    		numero[j] = sc.nextInt();
+    		}
+    		System.out.println("\nNUMEROS EN ORDEN INVERSO:");
+        		for (j = 9; j >= 0; j--) {
+            		System.out.println(numero[j]);
+        }
+    
+    
+    
+}
+}
+
+import java.util.Scanner;
+	public class ejer11{
+	public static void main(String agrs[]){
+	Scanner sc= new Scanner(System.in);
+	int numeros[] = new int[8];
+	int j=0;
+	int contador=0;
+	System.out.println("Escribe los numeros que deseas almacenar");
+	for (j=0;j<8;j++){
+	numeros[j] = sc.nextInt();
+	}
+	System.out.print("Cual numero deseas saber si esta almacenado?");
+	int buscar = sc.nextInt();
+	
+	for (j = 0; j < 8; j++) {
+   	 if (buscar == numeros[j]) {
+        	System.out.println("si esta almacenado");
+        	return;
+   	 }
+	}
+
+	System.out.println("no esta ealmacenado");
+	
+
+
+
+
+
+ }
+}
+
+import java.util.Scanner;
+	public class ejer12{
+	public static void main(String arg[]){
+	Scanner sc= new Scanner(System.in);
+	double dias[]=new double[7];
+	int i=0;
+	double ventatotal=0;
+	for(i=0;i<7;i++){
+		System.out.println("Escribe cuanto fue la venta de el dia " + (i+1));
+		dias[i]=sc.nextDouble(); 
+	}
+	double mayor = dias[0];  
+        int diaMayor = 1;
+	for(i=0;i<7;i++){
+		ventatotal=ventatotal+ dias[i];
+		if(dias[i]>mayor){
+		mayor=dias[i];
+		diaMayor=i+1;
+		}
+	}
+	System.out.println("Esta es la suma total de la semana" + ventatotal);
+	System.out.println("Esta fue el corte de caja con mayor valor el dia: " + diaMayor + "fue de:" + mayor);
+
+
+ }
+}
+
+
+import java.util.Scanner;
+	public class ejer13{
+	public static void main(String args[]){
+	Scanner sc=new Scanner(System.in);
+	int alumnos[][]= new int [3][4];
+	int nivel,idioma;
+	for(int j=0;j<12;j++){
+		System.out.println("Estudiante :" + (j+1));
+		System.out.println("Escoge tu nivel 0=basico 1=medio 2=perfeccionamiento");
+		nivel = sc.nextInt();
+		System.out.println("Escoge tu idioma 0=Inglés, 1 = Francés, 2 = Alemán y 3 = Ruso");
+		idioma = sc.nextInt();
+		alumnos[nivel][idioma]++;
+	}
+	System.out.println("\n\tTABLA DELOS 12 ALUMNOS");
+	for(int j =0; j<3;j++){
+		for(int i=0;i<4;i++){
+			System.out.print(alumnos[j][i] +  "  ");
+	 }
+	}
+	System.out.println();
+
+ }
+}
+
+
+import java.util.Scanner;
+	public class ejer14{
+	public static void main(String args[]){
+	Scanner sc= new Scanner(System.in);
+	String nombre[] = new String[4];
+	double sueldos[][] = new double[4][3];
+	double totales[] = new double[4];
+	for(int j=0; j<4;j++){
+	System.out.println("Ingrese el nombre de el empleado " + (j+1));
+	nombre[j]= sc.next();
+		for(int i=0;i<3;i++){
+		System.out.println("INGRESA EL MONTO DEL MES" + (i+1));
+		sueldos[j][i]=sc.nextDouble();
+		totales[j]=totales[j]+sueldos[j][i];
+		}
+	}
+	double totaltt =0;
+	for(int j=0;j<4;j++){
+	totaltt=totaltt+totales[j];
+	}
+	   System.out.println("\nTOTAL PAGADO EN 3 MESES: $" + totaltt);
+
+	 double mayor = totales[0];
+        String nombreMayor = nombre[0];
+
+        for (int j = 1; j < 4; j++) {
+            if (totales[j] > mayor) {
+                mayor = totales[j];
+                nombreMayor = nombre[j];
+            }
+        }
+
+        System.out.println("\nEmpleado con mayor ingreso: " + nombreMayor);
+        System.out.println("Ingreso total: $" + mayor);	
+
+
+ }
+}
+
+import java.util.Scanner;
+public class ejer15 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String pais[] = new String[4];
+        double temp[][] = new double[4][3];
+        double media[] = new double[4];
+
+        for(int j=0; j<4; j++){
+            System.out.println("Ingresa el nombre del pais " + (j+1));
+            pais[j] = sc.next();
+            for(int l=0; l<3; l++){
+                System.out.println("Temperatura del mes " + (l+1) + " para " + pais[j]);
+                temp[j][l] = sc.nextDouble();
+                media[j] = media[j] + temp[j][l];
+            }
+            media[j] = media[j] / 3;
+        }
+
+        System.out.println("\nPAISES Y TEMPERATURAS REGISTRADAS");
+        for(int j=0; j<4; j++){
+            System.out.print(pais[j] + "\t");
+            for(int l=0; l<3; l++){
+                System.out.print(temp[j][l] + "\t");
+            }
+            System.out.println();
+        }
+
+        System.out.println("\nTEMPERATURA MEDIA TRIMESTRAL");
+        for(int j=0; j<4; j++){
+            System.out.println(pais[j] + ": " + media[j]);
+        }
+
+        double mayor = media[0];
+        String paisMayor = pais[0];
+        for(int j=1; j<4; j++){
+            if(media[j] > mayor){
+                mayor = media[j];
+                paisMayor = pais[j];
+            }
+        }
+
+        System.out.println("\nPAIS CON MAYOR TEMPERATURA MEDIA: " + paisMayor);
+        System.out.println("Temperatura: " + mayor);
+    }
+}
+
+import java.util.Scanner;
+public class ejer16 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String ropa[][] = new String[3][3];
+
+        for(int j=0; j<3; j++){
+            System.out.println("Ingresa el nombre del articulo " + (j+1));
+            ropa[j][0] = sc.next();
+            System.out.println("Ingresa la talla:");
+            ropa[j][1] = sc.next();
+            System.out.println("Ingresa el color:");
+            ropa[j][2] = sc.next();
+        }
+
+        System.out.println("\nARTICULO\tTALLA\tCOLOR");
+        for(int j=0; j<3; j++){
+            System.out.println(ropa[j][0] + "\t" + ropa[j][1] + "\t" + ropa[j][2]);
+        }
+    }
+}
+
+
+import java.util.Scanner;
+public class ejer17 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String atletas[][] = new String[5][4];
+        double tiempos[] = new double[5];
+
+        for(int j=0; j<5; j++){
+            System.out.println("Nombre del atleta " + (j+1));
+            atletas[j][0] = sc.next();
+            System.out.println("Apellido:");
+            atletas[j][1] = sc.next();
+            System.out.println("Especialidad:");
+            atletas[j][2] = sc.next();
+            System.out.println("Tiempo registrado (s):");
+            tiempos[j] = sc.nextDouble();
+            atletas[j][3] = tiempos[j] + "";
+        }
+
+        double mejor = tiempos[0];
+        int pos = 0;
+        for(int j=1; j<5; j++){
+            if(tiempos[j] < mejor){
+                mejor = tiempos[j];
+                pos = j;
+            }
+        }
+
+        System.out.println("\nNOMBRE\tAPELLIDO\tESPECIALIDAD\tTIEMPO");
+        for(int j=0; j<5; j++){
+            System.out.println(atletas[j][0] + "\t" + atletas[j][1] + "\t\t" + atletas[j][2] + "\t\t" + atletas[j][3]);
+        }
+
+        System.out.println("\nMEJOR TIEMPO:");
+        System.out.println(atletas[pos][0] + " " + atletas[pos][1] + " con " + mejor + " segundos");
+    }
+}
